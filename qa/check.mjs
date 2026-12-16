@@ -42,7 +42,7 @@ for(const [width,height] of [[390,844],[1440,900],[360,740],[430,932],[768,1024]
  await page.evaluate(()=>Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode()})))
  if(animated)await page.waitForTimeout(1100)
  await check()
- assert.equal(await page.locator('#details + .reply + .attire').count(),1)
+ assert.equal(await page.locator('#details + .attire + .gallery + .reply + footer').count(),1)
  await snap('inside',true)
  if(width===1024)await page.locator('.reply').screenshot({path:'qa/shots/reply.jpg'})
  if(width===390) {

@@ -122,7 +122,7 @@ function App(){
         <p>I’d love to celebrate my {e.age}th birthday with you.</p>
         <a className="link" href="#details">The finer details ↓</a></div>
       </section>
-      {opened&&<><Details/><Reply/><Attire/><Gallery/>
+      {opened&&<><Details/><Attire/><Gallery/><Reply/>
       <footer className="garden"><p>Thank you for being part of my story.</p><h2>With love, {e.name}</h2>
       <button className="link" onClick={()=>{history.replaceState(null,'',location.pathname);set(false);requestAnimationFrame(()=>document.querySelector<HTMLButtonElement>('.opener')?.focus())}}>Return to the envelope</button></footer></>}
     </main></>
