@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.research/
+.playwright-cli/
+qa/shots/
+/Shanen-Invitation.html
